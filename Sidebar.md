@@ -1,6 +1,0 @@
-- [Guia da reportagem](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/wiki/Home)
-- [Arquitetura técnica e interatividade](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/wiki/Arquitetura-e-simulador)
-- [Engenharia, aquisição e apuração](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/wiki/Dados-e-apuracao)
-- [Fontes, limites e direitos](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/wiki/Fontes-e-direitos)
-- [Arquitetura narrativa e fundamentos visuais](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/wiki/Narrativa)
-- [Guia de reprodução da versão 1.1](https://github.com/edinaldormj/ivi-ppgcc-tp3-qs2023/wiki/Reproducao)
